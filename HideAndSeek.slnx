@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HideAndSeek.Protocol/HideAndSeek.Protocol.csproj" />
+    <Project Path="src/HideAndSeek.Core/HideAndSeek.Core.csproj" />
+    <Project Path="src/HideAndSeek.Server/HideAndSeek.Server.csproj" />
+    <Project Path="src/HideAndSeek.Plugin/HideAndSeek.Plugin.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HideAndSeek.Tests/HideAndSeek.Tests.csproj" />
+  </Folder>
+</Solution>

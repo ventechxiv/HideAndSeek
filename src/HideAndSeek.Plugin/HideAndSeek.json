@@ -1,0 +1,9 @@
+{
+  "Author": "ventechxiv",
+  "Name": "Hide and Seek",
+  "Punchline": "Multiplayer hide-and-seek for friends, Free Companies and community events.",
+  "Description": "Create a private lobby, share the room code, and play hide and seek with up to 24 players across worlds and data centres. Six game modes (Classic, Hide and Sneak, Kitty Infection, Sardines, Hide in Plain Sight, Kitty Chaos), random Kitty Chaos events, catch confirmation with host adjudication, opt-in hints, scoring, awards and tournaments.\n\nUses an external synchronization server (community-hosted or self-hosted). Position sharing is off by default.\n\nNever moves your character, targets anyone for you, or blocks your controls.\n\nCommands:\n/hideandseek or /has - main window\n/has join CODE - join a lobby",
+  "ApplicableVersion": "any",
+  "Tags": [ "minigame", "hide and seek", "social", "events", "multiplayer" ],
+  "AcceptsFeedback": true
+}
