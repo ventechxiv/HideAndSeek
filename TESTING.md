@@ -27,6 +27,24 @@ dotnet run --project src/HideAndSeek.Server --launch-profile Development
 
 Dev-load the plugin, set the server to `http://localhost:5080`, create a lobby, then Host controls → Round tab → **Add simulated player** (repeat) and **Ready all simulated players**. Simulated players accept catches and complete some chaos challenges, so a single game client can play every mode. Never enable Simulation on a public server.
 
+## Testing with friends (Cloudflare quick tunnel)
+
+To let other players reach a server running on your PC, without a VPS or port forwarding:
+
+```powershell
+winget install --id Cloudflare.cloudflared -e
+tools/Start-TestTunnel.ps1
+```
+
+The script starts the server (Development profile, so simulated players are allowed) unless one is already running on port 5080, opens a Cloudflare quick tunnel, and prints an address like `https://random-words.trycloudflare.com`. No Cloudflare account is needed.
+
+Each tester:
+1. Dev-loads the plugin DLL you send them (until a release exists).
+2. Sets the plugin's server address to the printed `https://…trycloudflare.com` address.
+3. Joins with the room code you share.
+
+Limits: the address changes every time the tunnel restarts (testers must update it), it only works while your PC and the script are running, and quick tunnels have no uptime guarantee. Anyone with the address can reach the server, so share it only with testers. Use a real server for public play (SERVER_SETUP.md).
+
 ## In-game checklist (manual — not yet done for v0.1.0)
 
 Things the automated tests can't reach because they need the real game:
