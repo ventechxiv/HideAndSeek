@@ -87,7 +87,7 @@ Status as of 2026-12-06 (v0.1.0). Automated: 81 tests passing (engine, chaos, hi
 | First-time setup wizard | Built |
 | Accessibility: UI/HUD scale, colourblind palette, light/dark, text labels on every colour | Built |
 | Localization infrastructure (`Loc.T`, `loc/<lang>.json`) | Built for HUD labels; **remaining UI strings still to be wrapped** |
-| Dependency licences | Done (see README) |
+| Project licence (MIT) and dependency licences | Done (see README) |
 | Release packaging (DalamudPackager `latest.zip`) | Built (Release build) |
 | Custom repository JSON / official repo submission | **Planned**. Official repository eligibility is **not** claimed: it needs review by the Dalamud plugin approval team, which is subjective, and this plugin depends on an external server |
 | In-game verification of every window and the target/identity read | **Pending** |

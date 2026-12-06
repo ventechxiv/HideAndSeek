@@ -71,4 +71,4 @@ v0.1.0: all modes, chaos events, server and UI are built; the engine and server 
 | Microsoft.Data.Sqlite, SQLitePCLRaw | MIT / Apache-2.0; SQLite is public domain |
 | xunit.v3, Microsoft.AspNetCore.Mvc.Testing (tests only) | Apache-2.0 / MIT |
 
-Choose a licence for this project before publishing (AGPL-3.0 is the common choice for Dalamud plugins because Dalamud itself is AGPL).
+Hide and Seek is released under the [MIT licence](LICENSE).
